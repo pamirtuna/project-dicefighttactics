@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "C:/Users/tunap/Documents/Godot Projects/project-dicefighttactics/tools/godot-mcp-launcher.ps1"
+      ]
+    }
+  }
+}
